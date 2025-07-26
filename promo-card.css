@@ -1,0 +1,63 @@
+.promotion-card{
+  width: 1640px;
+  height: 300px;
+  background-color: #1B283F;
+  margin-top: 70px;
+  margin-left: 120px;
+  border-radius: 15px;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+}
+
+.rhone{
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  right: 0;
+}
+.promo-content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.promo-title{
+  font-family: "Abril Fatface", serif;
+  color: white;
+  font-size: 30px;
+  margin-top: 20px;
+  margin-left: 60px;
+}
+.promo-description{
+  color: #FFFFFF99;
+  margin-top: 20px;
+  margin-left: 360px;
+  width: 850px;
+  line-height: 38px;
+  font-size: 25px;
+  font-family: Arial;
+}
+.promo-join-button{
+  position: relative;
+}
+.join-button{
+  border: none;
+  background-color: #007AFF;
+  color: white;
+  font-family: "Abril Fatface", serif;
+  font-size: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border-radius: 5px;
+  margin-left: 60px;
+  transition: opacity 0.2s;
+}
+.join-button:hover{
+  cursor: pointer;
+  opacity: 0.8;
+}
+.join-button:active{
+  opacity: 0.3;
+}

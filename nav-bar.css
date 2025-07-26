@@ -1,0 +1,101 @@
+.nav-bar{
+  z-index: 1;
+  position: absolute;
+  top: 30px;
+  
+}
+.bar{
+  width: 1440px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.logo{
+  width: 170px;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  left: 100px;
+}
+  .logo-png{
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+  }
+  .logo-name{
+    font-family: atma;
+    font-size: 25px;
+    font-weight: bold;
+    margin-left: 7px;
+  }
+
+.browse{
+  position: absolute;
+  left: 320px;
+  font-family: Arial;
+  font-size: 20px;
+  color: white;
+}
+
+.search{
+  position: absolute;
+  left: 570px;
+  width: 440px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+  .search-bar{
+    background-color: transparent;
+    border: none;
+    width: 128px;
+    margin-left: 10px;
+  }
+  .search-icon{
+    width: 15px;
+    height: 15px;
+    object-fit: cover;
+    margin-right: 20px;
+  }
+
+.insturctor{
+  position: absolute;
+  left: 1100px;
+  color: white;
+  font-family: Arial;
+  transition: text-decoration 0.1s;
+}
+  .insturctor:hover{
+    cursor: pointer;
+    text-decoration: underline;
+  }
+.shopping-cart{
+  position: absolute;
+  left:1260px
+}
+  .shopping-cart-icon{
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+  }
+.notifications{
+  position: absolute;
+  left: 1320px;
+}
+  .notifications-icon{
+    width: 25px;
+    height: 25px;
+    object-fit: cover;
+  }
+.profile{
+  position: absolute;
+  left: 1375px;
+}
+  .pfp{
+    width: 35px;
+    height: 35px;
+    border-radius: 25px;
+    object-fit: cover;
+  }

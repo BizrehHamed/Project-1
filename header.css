@@ -1,0 +1,41 @@
+.header{
+  position: relative;
+  top: -10px;
+  left: -10px;
+}
+.header-background{
+  position: relative;
+}
+.background{
+  width: 1865px;
+  height: 990px;
+  object-fit: cover;
+}
+.background-quote{
+  width: 1865px;
+  height: 665px;
+  background-color: rgba(0,0,0,0.5);
+  font-family: Playfair;
+  position: absolute;
+  top: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.title{
+  color: white;
+  font-weight: bold;
+  font-size: 48px;
+  position: absolute;
+  top: 234px;
+  left: 480px;
+}
+.subtitle{
+  font-family: Arial;
+  color: #F9F9F9E5;
+  font-size: 24px;
+  position: absolute;
+  top: 350px;
+  left: 555px;
+}
